@@ -1,0 +1,257 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --cokelat: #6f4e37;
+    --gelap: #4b2e1e;
+    --krem: #fff8ee;
+    --pasir: #deb887;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: var(--gelap);
+}
+
+#header {
+    width: 90%;
+    margin: auto;
+    padding: 20px 10px;
+    background-color: var(--cokelat);
+    text-align: center;
+    color: white;
+}
+
+#header h1 {
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+#menu {
+    width: 90%;
+    margin: auto;
+    padding: 10px;
+    background-color: var(--pasir);
+    border-bottom: 3px solid var(--gelap);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#menu .nav-link {
+    color: var(--gelap);
+    font-weight: bold;
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+#menu .nav-link:hover,
+#menu .nav-link.active {
+    color: white;
+    background-color: var(--cokelat);
+}
+
+.navbar-toggler {
+    border: 1px solid var(--gelap);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem #4b2e1e33;
+}
+
+
+#content {
+    width: 90%;
+    margin: auto;
+    padding: 24px;
+    background-color: var(--krem);
+    min-height: 70vh;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--gelap);
+}
+
+.judul {
+    text-align: center;
+    border-bottom: 2px dashed var(--cokelat);
+    padding-bottom: 10px;
+    margin-bottom: 24px;
+}
+
+.teks {
+    text-align: justify;
+    line-height: 1.7;
+}
+
+.kotak,
+.card {
+    border: 1px solid #d2b48c;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.kotak {
+    padding: 15px;
+    background-color: white;
+    text-align: center;
+    height: 100%;
+}
+
+.kotak img {
+    max-width: 100%;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-img-top,
+.gambar-menu {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background-color: #eee;
+}
+
+
+.tombol,
+.btn-cokelat {
+    background-color: var(--cokelat);
+    color: white;
+    border: 0;
+}
+
+.tombol:hover,
+.btn-cokelat:hover {
+    background-color: var(--gelap);
+    color: white;
+}
+
+.tombol-filter {
+    border: 1px solid var(--cokelat);
+    color: var(--cokelat);
+    background-color: transparent;
+}
+
+.tombol-filter:hover,
+.tombol-filter.active {
+    background-color: var(--cokelat);
+    color: white;
+}
+
+
+.form-menu {
+    background-color: white;
+    border: 1px solid #e5d8c7;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #4b2e1e14;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--cokelat);
+    box-shadow: 0 0 0 0.2rem #6f4e3726;
+}
+
+.table thead th {
+    background-color: var(--pasir);
+    color: var(--gelap);
+}
+
+.cart-qty {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-qty button {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+}
+
+
+.stat-card {
+    background-color: white;
+    border: 1px solid #d2b48c;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    height: 100%;
+}
+
+.stat-card h2 {
+    margin: 8px 0 0;
+}
+
+.empty-state {
+    padding: 25px;
+    text-align: center;
+    color: #777;
+}
+
+.payment-box {
+    background-color: #fff8ee;
+    border: 1px dashed var(--cokelat);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.va-code {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+
+    #header,
+    #menu,
+    #content {
+        width: 100%;
+    }
+
+    #content {
+        padding: 15px;
+    }
+
+    #menu .nav-link {
+        padding: 9px;
+        font-size: 14px;
+    }
+
+    .gambar-menu,
+    .card-img-top {
+        height: 160px;
+    }
+
+    .va-code {
+        font-size: 19px;
+    }
+}
+
+@media print {
+
+    #header,
+    #menu,
+    .no-print,
+    #footer {
+        display: none !important;
+    }
+
+    #content {
+        width: 100%;
+        background-color: white;
+        padding: 0;
+    }
+
+    body {
+        background-color: white;
+    }
+}
