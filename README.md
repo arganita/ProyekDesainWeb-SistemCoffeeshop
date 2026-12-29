@@ -210,11 +210,11 @@ Tanggung Jawab: JavaScript, LocalStorage, Pengolahan Data, dan Pengujian Fitur
 
 Integrasi dan Kerja Sama
 
-1. Menggabungkan struktur halaman, desain, dan fungsi JavaScript.
-2. Memastikan setiap halaman memiliki tampilan yang konsisten.
-3. Memastikan seluruh navigasi dan tombol berfungsi sesuai kegunaannya.
-4. Melakukan pemeriksaan tampilan website pada desktop dan perangkat mobile.
-5. Melakukan pengujian akhir sebelum website dikumpulkan.
+a. Menggabungkan struktur halaman, desain, dan fungsi JavaScript.
+b. Memastikan setiap halaman memiliki tampilan yang konsisten.
+c. Memastikan seluruh navigasi dan tombol berfungsi sesuai kegunaannya.
+d. Melakukan pemeriksaan tampilan website pada desktop dan perangkat mobile.
+e. Melakukan pengujian akhir sebelum website dikumpulkan.
 
 9. Penutup
 
